@@ -1,0 +1,50 @@
+CognoDB Graph Benchmark Results
+================================
+
+Dataset:
+MovieLens
+
+Queries:
+1. movie_by_id
+2. user_ratings
+3. movie_ratings
+4. top_rated_movies
+5. user_recommendations
+
+Benchmark after indexes
+=======================
+
+movie_by_id:
+p50 = 408.50 ms
+p95 = 720.96 ms
+
+user_ratings:
+p50 = 408.33 ms
+p95 = 681.38 ms
+
+movie_ratings:
+p50 = 407.98 ms
+p95 = 694.08 ms
+
+top_rated_movies:
+p50 = 1461.54 ms
+p95 = 1697.13 ms
+
+user_recommendations:
+p50 = 406.84 ms
+p95 = 630.79 ms
+
+
+Query Validation
+================
+
+top_rated_movies successfully returned 10 movies.
+
+Top result:
+Secrets & Lies (1996)
+Average rating: 4.59
+Number of ratings: 11
+
+Database indexes created:
+- Movie movieId index
+- User userId index
